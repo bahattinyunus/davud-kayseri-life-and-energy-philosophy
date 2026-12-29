@@ -1,9 +1,6 @@
 ﻿
 # 🏛️ anadolu-irfaninin-mimari-davudu-kayserinin-hayati-ve-enerji-felsefesi
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 > *"Evrende var olan her şey, 'Vücud-u Mutlak' denilen tek ve sonsuz kaynağın sınırsız tecellilerinden (enerji yansımalarından) ibarettir."*
 
 Bu açık kaynaklı araştırma, belgeleme ve felsefe arşivi projesi; Osmanlı'nın kuruluş yıllarında eğitim sisteminin (İlmiye sınıfının) fikri temelini atan, İznik Medresesi'nin ilk Başmüderrisi (Rektörü) ve Muhyiddin İbnü'l-Arabî'nin *Vahdet-i Vücud* okulunun en büyük sistemleştiricilerinden olan **Dâvûd-i Kayserî**'nin (1258/1261 - 1350) yaşamını, eserlerini ve şaşırtıcı derecede modern bilimle örtüşen varlık felsefesini dijitalleştirmek amacıyla kurulmuştur.
