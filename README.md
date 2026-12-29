@@ -111,3 +111,10 @@ Bu depo **MIT Lisansı** altında korunmaktadır. İrfan evrenseldir; bilgiyi re
 <!-- /ARAT-DYNAMICS-BRAND -->
 
 ```
+
+---
+
+<p align="center">
+  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
+  <sub>— Bediüzzaman Said Nursî</sub>
+</p>
